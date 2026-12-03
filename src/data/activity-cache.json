@@ -2,22 +2,12 @@
   "github": {
     "username": "xixi-in-polyu",
     "profileUrl": "https://github.com/xixi-in-polyu",
-    "updatedAt": "2026-12-01T19:23:28.917Z",
+    "updatedAt": "2026-12-03T00:33:54.667Z",
     "status": "fresh",
     "totals": {
       "contributions": 118
     },
     "days": [
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-03",
         "count": 0,
@@ -1835,6 +1825,16 @@
       },
       {
         "date": "2026-12-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-03",
         "count": 0,
         "level": 0
       }
